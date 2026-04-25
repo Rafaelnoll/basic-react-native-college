@@ -19,32 +19,10 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={colorScheme === "dark" ? DarkTheme : DefaultTheme}>
       <Stack>
-        <Stack.Screen
-          name="index"
-          options={{
-            headerShown: false,
-          }}
-        />
-
-        <Stack.Screen
-          name="(tabs)"
-          options={{
-            headerShown: false,
-          }}
-        />
-
-        <Stack.Screen
-          name="product/[id]"
-          options={{
-            title: "Produto",
-            headerBackTitle: "Voltar",
-          }}
-        />
-
-        <Stack.Screen
-          name="modal"
-          options={{ presentation: "modal", title: "Modal" }}
-        />
+        <Stack.Screen name="index" options={{ headerShown: false }} />
+        <Stack.Screen name="home" options={{ headerShown: false }} />
+        <Stack.Screen name="product/[id]" options={{ title: "Detalhes" }} />
+        <Stack.Screen name="info" options={{ title: "Informações do Grupo" }} />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>

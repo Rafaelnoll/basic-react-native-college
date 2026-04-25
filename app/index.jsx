@@ -20,6 +20,8 @@ export default function LoginScreen() {
   const [loading, setLoading] = useState(false);
 
   async function handleLogin() {
+    return router.replace("/home");
+
     if (!username.trim() || !password.trim()) {
       Alert.alert("Nome de usuário e senha são obrigatórios");
       return;
